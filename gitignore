@@ -1,0 +1,11 @@
+# Generated config files (site-specific, created at runtime)
+detection_config.json
+region_config.json
+
+# Environment / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
